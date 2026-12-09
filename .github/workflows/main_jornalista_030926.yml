@@ -2,9 +2,7 @@ name: Bot Jornalista 030926N
 
 on:
   schedule:
-    # Roda nos minutos 05 e 35 de cada hora
-    # Evita o atraso do GitHub no minuto 00
-    - cron: '0 */1 * * *'
+    - cron: '0 */2 * * *'
   workflow_dispatch:
 
 jobs:
