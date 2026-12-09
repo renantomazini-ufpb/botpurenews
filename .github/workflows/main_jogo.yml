@@ -1,4 +1,4 @@
-name: Bot Bluesky
+name: Jogo Lançado
 
 on:
   schedule:
@@ -22,7 +22,7 @@ jobs:
         run: pip install atproto feedparser
 
       - name: Run bot
-        run: python -m program.bot.botbsky_acusacoes
+        run: python -m program.botbsky_gameNovo
         env:
           BSKY_USER: ${{ secrets.BSKY_USER }}
           BSKY_PASS: ${{ secrets.BSKY_PASS }}
