@@ -79,8 +79,6 @@ Livro Interativo
 Ficção Interativa
 Aventura de Texto 
 JRPG
-RPG Estilo Japonês 
-Aventura Estilo Japonesa 
 Quebra-cabeça de Encaixe
 Jigsaw 
 Simulador de Vida
@@ -171,7 +169,6 @@ Soccer
 Golfe 
 Hóquei 
 Corrida de Cavalos
-Turfe 
 Olimpíada
 Esportes Mistos 
 Paintball 
@@ -309,4 +306,12 @@ Jogo Extra
 Extras Físicos 
 Fangame
 Jogo de Fã 
-Licenciado 
+Licenciado
+Undertalelike
+JogoFrito
+CozyGame
+Noir
+Abstrato
+GTAlike
+Hacker
+Demo

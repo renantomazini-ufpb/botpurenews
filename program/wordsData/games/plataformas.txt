@@ -1,4 +1,6 @@
 Windows
+Windows
+Windows
 Linux
 MS-DOS
 Commodore 64
@@ -11,12 +13,17 @@ Super Nintendo (SNES)
 SEGA Mega Drive / Genesis
 PlayStation 1
 PlayStation 2
+PlayStation 2
+PlayStation 2
+PlayStation 2
 PlayStation 3
 PlayStation 4
 PlayStation 5
 Nintendo 64
 SEGA Saturn
 SNK Neo Geo
+R36s
+Xbox
 Xbox One
 Xbox 360
 Xbox Series S

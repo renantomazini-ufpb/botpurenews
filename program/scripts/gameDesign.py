@@ -113,7 +113,7 @@ def generate_dada_game():
             
 
             trimestre = random.choice(["Q1", "Q2", "Q3", "Q4"])
-            ano = random.randint(2027, 2047)
+            ano = random.randint(1982, 2097)
             lancamento = f"{trimestre} de {ano}"
 
             qtd_plat = min(random.randint(1, 4), len(plataformas))
@@ -124,7 +124,7 @@ def generate_dada_game():
 
 
             output = (
-                f"Anunciado novo jogo: {new_title}\n"
+                f"Jogo do dia: {new_title}\n"
                 f"Publicado por: {estudio}\n"
                 f"Lançamento: {lancamento}\n"
                 f"Plataformas: {chosen_plats}\n"
