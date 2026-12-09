@@ -1,0 +1,312 @@
+Ação 
+Expansão
+DLC 
+Aventura 
+Coletânea 
+Educacional 
+Jogos de Azar
+Cassino 
+Incremental
+Idle 
+Quebra-cabeça
+Puzzle 
+Corrida
+Condução 
+RPG 
+Simulação 
+Edição Especial 
+Esportes 
+Estratégia
+Tática 
+Primeira Pessoa 
+Terceira Pessoa 
+Jogo de Áudio 
+Visão Traseira 
+Visão Diagonal Superior
+Axonométrica 
+Visão Lateral
+Side-scrolling 
+Baseado em Texto
+Planilha 
+Visão Superior
+Top-down 
+Rolagem 2D 
+Câmera Cinemática 
+Tela Fixa
+Estática 
+Câmera Livre 
+Isométrico 
+Anime
+Mangá 
+Realidade Aumentada 
+FMV
+Vídeo Interativo 
+Live Action
+Atores Reais 
+Fundo em Vídeo 
+Meditativo
+Zen 
+Mundo Persistente 
+Tempo Real 
+Turnos 
+4X 
+RPG de Ação 
+Fliperama
+Arcade 
+Artilharia 
+Battle Royale 
+Briga de Rua
+Beat 'em up 
+Jogo de Tabuleiro 
+Cartas
+Peças 
+Xadrez 
+Construção de Cidades
+Simulação de Construção 
+Simulador de Encontro 
+Quebra-cabeça de Blocos
+Tipo Tetris 
+Luta 
+Elementos de Jogos de Azar 
+Game Show
+Quiz
+Perguntas 
+Aventura Gráfica 
+Hack and Slash 
+Objetos Escondidos 
+Caça 
+Livro Interativo 
+Ficção Interativa
+Aventura de Texto 
+JRPG
+RPG Estilo Japonês 
+Aventura Estilo Japonesa 
+Quebra-cabeça de Encaixe
+Jigsaw 
+Simulador de Vida
+Social 
+MOBA 
+Simulador de Gerenciamento
+Negócios 
+MMO
+Multijogador Massivo 
+Treinamento Mental
+Brain Age 
+Metroidvania 
+Minijogos 
+Música
+Ritmo 
+Estilo Pong
+Raquetes 
+Jogo de Festa
+Party Game 
+Flíper
+Pinball 
+Plataforma 
+Elementos de Quebra-cabeça 
+Quick Time Events
+QTEs 
+Elementos de RPG 
+Shoot 'em up de Trilho
+Rail Shooter 
+Estratégia em Tempo Real
+RTS 
+Tática em Tempo Real
+RTT 
+Roguelike 
+Sandbox
+Mundo Aberto 
+Tiro
+Shooter 
+Furtividade
+Stealth 
+Terror de Sobrevivência
+Survival Horror 
+RPG Tático 
+Tiro Tático
+Tactical Shooter 
+Combinação de Peças
+Mahjong
+Match-3 
+Gerenciamento de Tempo 
+Comandos com Tempo Limite 
+Defesa de Torres
+Tower Defense 
+Card Game Colecionável
+TCG 
+Manobras
+Acrobacias 
+Estratégia em Turnos
+TBS 
+Tática em Turnos
+TBT 
+Visual Novel
+Novela Visual 
+Wargame
+Jogo de Guerra Estratégico 
+Construção de Palavras 
+Controle Direto 
+Estrutura de Menus 
+Controle por Movimento 
+Controle de Múltiplas Unidades
+Personagens 
+Apontar e Clicar
+Point and Click 
+Interpretador de Texto
+Text Parser 
+Controle por Voz 
+Atletismo 
+Beisebol 
+Basquete 
+Boliche 
+Boxe 
+Críquete 
+Dardos
+Tiro ao Alvo 
+Queimada 
+Pesca 
+Futebol Americano 
+Futebol
+Soccer 
+Golfe 
+Hóquei 
+Corrida de Cavalos
+Turfe 
+Olimpíada
+Esportes Mistos 
+Paintball 
+Tênis de Mesa
+Ping-Pong 
+Sinuca
+Squash
+Rugby 
+Vela 
+Skate 
+Snowboard
+Surfe 
+Tênis 
+Vôlei 
+Wakeboard 
+Luta Livre
+Wrestling 
+EcologiaNatureza 
+Língua Estrangeira 
+Geografia 
+Artes Gráficas
+Desenho 
+Saúde
+Nutrição 
+História 
+Matemática
+Lógica 
+Música 
+Pré-escolar
+Crianças Pequenas 
+Leitura
+Escrita 
+Religião 
+Ciências 
+Sociologia 
+Digitação 
+Agrícola
+Industrial 
+Automóvel 
+Bicicleta
+Ciclismo 
+Ônibus 
+Aviação
+Voo 
+Helicóptero 
+Hovercraft 
+Mecha
+Robô Gigante 
+Motocicleta 
+Náutico
+Embarcações 
+Fora de Estrada
+Off-Road 
+Artilharia Autopropulsada 
+Mone de Neve
+Snowmobile 
+Voo Espacial 
+Corrida de Rua 
+Tanque de Guerra 
+Corrida em Circuito 
+Trem
+Ferrovia 
+Transporte 
+Caminhão 
+Simulador de Veículos 
+Combate Veicular 
+Era dos Descobrimentos
+Iluminismo 
+História Alternativa 
+Ásia 
+China
+Antiguidade Clássica 
+Guerra Fria 
+Contemporâneo 
+Cyberpunk
+Ficção Científica Sombria 
+Egito Antigo 
+Europa 
+Fantasia 
+Eventos Históricos 
+Era Industrial 
+Entre Guerras 
+Medieval 
+Oceania 
+Pós-apocalíptico 
+Pré-histórico 
+Ficção Científica
+Futurista 
+Piratas
+Caribe 
+Steampunk 
+Velho Oeste
+Western 
+Primeira Guerra Mundial 
+Segunda Guerra Mundial 
+Adulto
+Conteúdo Adulto 
+Comédia 
+Crime
+Policial 
+Detetive
+Mistério 
+Cuidados de Saúde 
+Terror 
+Artes Marciais 
+Romance 
+Espionagem 
+Sobrevivência 
+Suspense
+Thriller 
+Guerra 
+Áudio
+Moeda do Jogo
+Créditos 
+Customização
+Visual
+Skin 
+Upgrade de Edição 
+Extras 
+Modo de Jogo 
+Item 
+Mapa
+Fase 
+Mecânicas 
+NPC
+Inimigo 
+Outros 
+Unidade do Jogador 
+História
+Missão 
+Melhoria
+Extras Digitais 
+Conteúdo
+Jogo Extra 
+Extras Físicos 
+Fangame
+Jogo de Fã 
+Licenciado 
