@@ -22,8 +22,8 @@ jobs:
         run: pip install atproto
 
       - name: Run bot
-        # Executa o arquivo diretamente, ignorando o __init__.py da pasta program
-        run: python program/botbsky_gameNovo.py
+        # Caminho corrigido adicionando a pasta /bot/
+        run: python program/bot/botbsky_gameNovo.py
         env:
           BSKY_USER: ${{ secrets.BSKY_USER }}
           BSKY_PASS: ${{ secrets.BSKY_PASS }}
