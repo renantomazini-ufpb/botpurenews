@@ -1,8 +1,8 @@
-name: Bot Bluesky
+name: Jogo Lançado
 
 on:
   schedule:
-    - cron: "30 12 * * *"
+    - cron: "0 15 * * *"
   workflow_dispatch:
 
 jobs:
@@ -19,10 +19,11 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install atproto feedparser
+        run: pip install atproto
 
       - name: Run bot
-        run: python -m program.bot.botbsky_acusacoes
+        # Caminho corrigido adicionando a pasta /bot/
+        run: python program/bot/botbsky_gameNovo.py
         env:
           BSKY_USER: ${{ secrets.BSKY_USER }}
           BSKY_PASS: ${{ secrets.BSKY_PASS }}
