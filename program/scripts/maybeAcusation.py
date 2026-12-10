@@ -66,7 +66,6 @@ def maybeAcusation():
         "Se liga",
         "​💣​",
         "​💣 explodam​",
-        "​!!!​",
     ]
     chamada =  random.choice(calls)
 
