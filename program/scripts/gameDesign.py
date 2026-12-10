@@ -138,7 +138,7 @@ def generate_dada_game():
                     alt_text = load_alt_text(image_path.name)
                 return output, image_path, alt_text
 
-    return "📢 Anunciado novo jogo: Chroma 171\n🏢 Publicado por: Behold\n📅 Lançamento: Q1 de 2027\n🕹️ Plataformas: PC\n#indie", None, ""
+    return " Anunciado novo jogo: Chroma 171\n Publicado por: Behold\n Lançamento: Q1 de 2027\n Plataformas: PC\n#indie", None, ""
 
 
 if __name__ == "__main__":
