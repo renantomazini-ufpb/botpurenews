@@ -101,7 +101,7 @@ def generate_dada_game():
             if random.random() < 0.3:
                 new_title = f"{p1} - {p2.capitalize()}"
             else:
-                connector = random.choice(["","","", " X", " &", " Simulator","-", " 2", " 3", " 4", " 5","2077"," The", " official", "", " GOTY "])
+                connector = random.choice(["","","", " X", " &"," and"," ", " Simulator","-", " 2", " 3", " 4", " 5"," The", " official", "", " GOTY "])
                 new_title = f"{p1}{connector} {p2}"
             if random.random() < 0.2:
                 new_title = new_title + " remastered"
